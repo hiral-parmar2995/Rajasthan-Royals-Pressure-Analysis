@@ -4,7 +4,9 @@
 
 A data-driven cricket analytics project that evaluates how T20 players perform when match outcomes are most sensitive to the next delivery.
 
-## Live Demo : [Demo](https://player-performance-under-pressure.netlify.app/)
+## Live Demo :  
+ [Demo](https://player-performance-under-pressure.netlify.app/)
+
 ## 📌 Project Overview
 
 This project identifies the most reliable batters and bowlers under pressure using ball-by-ball cricket data from IPL, other T20 leagues, and T20 Internationals.
